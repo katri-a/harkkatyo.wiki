@@ -1,5 +1,4 @@
 ### Aikataulu
-40h per tekijä
 
 | Vko | Tehtävä | Suun(h) | Tot(h) | Milloin | Vastuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
