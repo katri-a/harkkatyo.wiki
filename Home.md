@@ -9,8 +9,8 @@ Noin 40h per tekijä.
 | 11 | MySql tietokanta pystyssä | 4h | | Ryhmä | 13.3 |
 | 12 | Raakaversio käyttöliittymästä | 4h | | Katri | |
 | 13 | Grafiikka valmis | 10h | 20h | Katri | |
-| 14 | Luokka | 1h | 1h | | |
+| 14 | Luokka | 1h | 1h | Katri | 13.4 |
 | 15 | Tiedostoon tallentaminen | 10h | 15h | Ryhmä | ei toimi |
 | 16 | Tiedostoon tallentaminen | 10h | 15h | Ryhmä | |
 | 17 | Tiedostosta lukeminen | 5h | 10h | Ryhmä | |
-|    | Loppuraportin kirjoittaminen | 2h | 2h | Ryhmä | 27.4 | 
+| 17 | Loppuraportin kirjoittaminen | 2h | 2h | Ryhmä | 27.4 | 
